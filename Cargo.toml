@@ -8,4 +8,7 @@ repository = "https://github.com/SuperInstance/ternary-dice"
 keywords = ["ternary", "dice", "prng", "xorshift", "random"]
 categories = ["algorithms", "simulation", "game-development"]
 
+homepage = "https://github.com/SuperInstance/ternary-dice"
+documentation = "https://docs.rs/ternary-dice"
+readme = "README.md"
 [dependencies]
